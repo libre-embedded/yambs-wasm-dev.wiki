@@ -9,6 +9,7 @@
 ## Not Covered
 
 * Using `onmessage` and/or `postMessage` from C++, (https://emscripten.org/docs/porting/connecting_cpp_and_javascript/embind.html#embind) haven't found an example to compare to that tries to do this
+* Using "WASM Audio Worklets" feature: https://emscripten.org/docs/api_reference/wasm_audio_worklets.html#wasm-audio-worklets
 
 Although it seems _possible_ to glue just about any C++ interaction to JavaScript and vice versa, there isn't anything compelling in the emscripten ecosystem yet for DOM control and general end-to-end control that doesn't rely on literal JavaScript code embedded in the C++ code.
 
